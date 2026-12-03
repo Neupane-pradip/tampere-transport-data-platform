@@ -518,7 +518,8 @@ It does not represent the entire transport network.
 ## AI assistance
 
 I use ChatGPT and Codex for explanations, code suggestions,
-debugging, tests and documentation.
+debugging, tests and documentation. The architecture diagram
+was made with Claude, Anthropic's AI coding assistant.
 
 I write and run the project step by step, review suggestions
 and use the results to develop my own understanding.
