@@ -9,6 +9,8 @@ validate, transform, store and analyse data from a real API.
 The starting point is departures from **Hervannan kampus A**
 in Tampere, stop `tampere:0835`.
 
+![Animated architecture: Task Scheduler starts the pipeline every 5 minutes; it fetches Digitransit departures with retries, saves a raw snapshot, validates and transforms it, and loads PostgreSQL in one transaction while pipeline_runs tracks each stage](docs/architecture.svg)
+
 ## Project status
 
 The project implements a local ETL pipeline with PostgreSQL storage,
